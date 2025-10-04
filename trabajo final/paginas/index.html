@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+<title>ProgramaWeb!</title>
+<style>
+@import "style.css";
+
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* El contenedor principal */
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+/* Estilo para el héroe */
+#hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 0;
+}
+
+/* Contenedor para el iframe al costado */
+#iframeContainer {
+    display: none;
+    position: fixed; 
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    width: 50%; 
+    height: 80%;
+    border: 2px solid rgba(0,0,0,0.3);
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+    background-color: white;
+    overflow: hidden;
+}
+
+/* Estilo del iframe */
+#iframeContainer iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Botón de cerrar (X) minimalista */
+#closeIframe {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #555;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.2s ease;
+    z-index: 10;
+}
+
+#closeIframe:hover {
+    color: crimson;
+    transform: scale(1.2);
+}
+
+/* 🆕 Estilos del asistente */
+#assistant {
+    position: fixed;
+    bottom: 15px;
+    left: 15px;
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    z-index: 1000;
+}
+
+#assistant img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #555;
+    background: #fff;
+    cursor: pointer;
+}
+
+#assistantBox {
+    display: none;
+    background: #fff;
+    border: 2px solid #888;
+    border-radius: 10px;
+    padding: 10px;
+    width: 240px;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    font-size: 14px;
+}
+
+#assistantBox h4 {
+    margin: 0 0 10px 0;
+    font-size: 16px;
+    color: blueviolet;
+    text-align: center;
+}
+
+#assistantBox button {
+    margin-top: 5px;
+    width: 100%;
+    padding: 8px;
+    border: none;
+    background: blueviolet;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#assistantBox button:hover {
+    background: indigo;
+}
+
+#assistantResponse {
+    margin-top: 10px;
+    padding: 8px;
+    background: #f1f1f1;
+    border-radius: 5px;
+    font-size: 13px;
+    color: #333;
+    min-height: 40px;
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container">
+<p class="logo">CodeWithDilan</p>
+<nav>
+<a href="#Somos-proya">Quien soy</a>
+<a href="#Nuestros-programas">Mis conocimientos</a>
+<a href="#caracteristicas">Características</a>
+<a href="#ubicacion">Nos ubicamos</a>
+<a href="#contacto">Contactanos</a>
+</nav>
+</div>
+</header>
+
+<section id="hero">
+<h1>Trabaja adecuadamente <br> con el mejor</h1>
+<h2>Dilan Julca Gallardo</h2>
+<!-- Botón para abrir la página al costado -->
+<a href="#" class="boton-aplica" id="openIframe">
+    SOBRE MI
+</a>
+</section>
+
+<!-- Contenedor para el iframe -->
+<div id="iframeContainer">
+    <button id="closeIframe">✖</button>
+    <iframe src="cv.html" id="iframeContent"></iframe>
+</div>
+
+<section id="Somos-proya">
+<div class="container">
+<div class="img-container"></div>
+<div class="texto">
+<h2>¡Hola! Soy Dilan<span class="color-acento"> Programador de Videojuegos</span></h2>
+<p>Soy un apasionado programador de videojuegos con 2 años de experiencia desarrollando y optimizando juegos para diversas plataformas.
+Mi enfoque está en crear experiencias inmersivas y de alta calidad, combinando habilidades técnicas con una profunda comprensión del diseño interactivo.
+A lo largo de mi carrera, he trabajado en proyectos que van desde crear una invasion alien hasta la creacion de un juego de lucha.
+Estoy especializado en Java y Phyton, y siempre me mantengo al tanto de las últimas tendencias y herramientas del sector para ofrecer soluciones innovadoras. </p>
+</div>
+</div>
+</section>
+
+<section id="Nuestros-programas">
+<div class="container">
+<h2>Conocimientos en</h2>
+<div class="programas">
+<div class="carta">
+<h3>Programador Java</h3>
+<p>Soy alguien con sólidos conocimientos en Java, experiencia desarrollando aplicaciones robustas y escalables. Me especializo en optimizar rendimiento y mejorar la calidad del código mediante buenas prácticas y patrones de diseño. Mi enfoque es resolver problemas de forma eficiente y desarrollar software sostenible.</p>
+<button>+ Info</button>
+</div>
+<div class="carta">
+<h3>Programador de Paginas Web</h3>
+<p>Soy un experto en desarrollo web, con experiencia en HTML, CSS, JavaScript, y frameworks como React y Angular. Me especializo en crear interfaces interactivas, optimizadas para rendimiento y usabilidad.Mi objetivo es construir páginas web modernas, accesibles y responsivas.</p>
+<button>+Info</button>
+</div>
+<div class="carta">
+<h3>Programador de Juegos</h3>
+<p>Soy programador de juegos con experiencia en motores como Unity y Unreal Engine. Me especializo en el desarrollo de mecánicas de juego, inteligencia artificial, optimización de rendimiento y creación de mundos interactivos. Trabajo con lenguajes como C# y C++, y me apasiona crear experiencias inmersivas y dinámicas para los jugadores.</p>
+<button>+Info</button> 
+</div>
+</div>
+</div>
+</section>
+
+<section id="caracteristicas">
+<div class="container">
+<ul>
+<li>✔️ 100% online</li>
+<li>✔️ Flexibilidad de horarios</li>
+<li>✔️ Soporte 1:1</li>
+<li>✔️ Asistencia Financiera</li>
+<li>✔️ Confianza asegurada</li>
+</ul>
+</div>
+</section>
+
+<!-- 🆕 Asistente -->
+<div id="assistant">
+    <img src="../imagenes/asistente.png" alt="Asistente" id="assistantAvatar">
+    <span id="assistantBubble">💬 ¿En qué puedo ayudarte?</span>
+    <div id="assistantBox">
+        <h4>¿En qué puedo ayudarte?</h4>
+        <button id="btnContact">📩 Contactarnos</button>
+        <button id="btnAbout">ℹ️ Sobre nosotros</button>
+        <button id="btnExtra">⭐ Nuestras redes</button>
+        <div id="assistantResponse"></div>
+    </div>
+</div>
+
+<!-- JavaScript para abrir/cerrar el iframe y el asistente -->
+<script>
+// Obtener el contenedor del iframe y los botones
+var iframeContainer = document.getElementById("iframeContainer");
+var openIframeButton = document.getElementById("openIframe");
+var closeIframeButton = document.getElementById("closeIframe");
+
+// Abrir/Cerrar iframe
+openIframeButton.onclick = function() {
+    iframeContainer.style.display = (iframeContainer.style.display === "none" || iframeContainer.style.display === "") ? "block" : "none";
+}
+closeIframeButton.onclick = function() {
+    iframeContainer.style.display = "none";
+}
+
+// 🆕 Lógica del asistente
+var assistantAvatar = document.getElementById("assistantAvatar");
+var assistantBox = document.getElementById("assistantBox");
+var assistantResponse = document.getElementById("assistantResponse");
+
+assistantAvatar.onclick = function() {
+    assistantBox.style.display = assistantBox.style.display === "block" ? "none" : "block";
+}
+// Al hacer clic en el avatar (la chica)
+assistantAvatar.onclick = function() {
+    // Mostrar u ocultar la caja del asistente
+    var isVisible = assistantBox.style.display === "block";
+    assistantBox.style.display = isVisible ? "none" : "block";
+
+    // Si se abre, ocultar la burbuja
+    if (!isVisible && assistantBubble) {
+        assistantBubble.style.display = "none";
+    }
+
+    // Si se cierra, volver a mostrar la burbuja
+    if (isVisible && assistantBubble) {
+        assistantBubble.style.display = "block";
+    }
+}
+// Botones del asistente
+document.getElementById("btnContact").onclick = function() {
+    assistantResponse.innerHTML = "<b>Puedes conctarnos enviandonos un mensaje al siguiente correo: dilanj608@gmail.com o al numero: +51 967103063</b>";
+}
+document.getElementById("btnAbout").onclick = function() {
+    assistantResponse.innerHTML = "<b>Soy una programador con mas de 2 años de experiencia creando videojuegos especialista en programa como unity y blender</b>";
+}
+document.getElementById("btnExtra").onclick = function() {
+  assistantResponse.innerHTML = `
+    <b>⭐ Puedes seguirme en mis redes sociales:</b><br><br>
+    <div class="redes" style="text-align:center; font-size:24px;">
+      <a href="https://x.com/home" target="_blank" style="margin:0 8px; color:#1DA1F2;"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="https://www.facebook.com/" target="_blank" style="margin:0 8px; color:#1877F2;"><i class="fa-brands fa-facebook"></i></a>
+      <a href="https://www.instagram.com/" target="_blank" style="margin:0 8px; color:#E4405F;"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://www.youtube.com/" target="_blank" style="margin:0 8px; color:#FF0000;"><i class="fa-brands fa-youtube"></i></a>
+      <a href="https://discord.com/" target="_blank" style="margin:0 8px; color:#5865F2;"><i class="fa-brands fa-discord"></i></a>
+      <a href="https://es.pinterest.com/" target="_blank" style="margin:0 8px; color:#BD081C;"><i class="fa-brands fa-pinterest"></i></a>
+    </div>
+  `;
+}
+</script><section id="ubicacion">
+  <div class="container">
+    <h2>Nos ubicamos en</h2>
+    
+    <div class="mapa">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3902.6430636835025!2d-77.06426431411191!3d-11.999181748064652!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105ce568c042771%3A0x6072f46c2b26e80!2sSENATI%20Sede%20Central!5e0!3m2!1ses!2spe!4v1759584383874!5m2!1ses!2spe" 
+        width="100%" 
+        height="400" 
+        style="border:0; border-radius:10px;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- 📨 Formulario de contacto -->
+<section id="contacto" style="padding:50px 0; background:#f9f9f9;">
+  <div class="container" style="max-width:600px; margin:auto; text-align:center;">
+    <h2 style="color:blueviolet;">Contáctanos</h2>
+    <form id="contactForm" action="https://formspree.io/f/xgvnzwbg" method="POST" style="display:flex; flex-direction:column; gap:15px; text-align:left;">
+      <label>Nombre:
+        <input type="text" name="nombre" required style="width:100%; padding:8px; border:1px solid #ccc; border-radius:5px;">
+      </label>
+      <label>Correo:
+        <input type="email" name="correo" required style="width:100%; padding:8px; border:1px solid #ccc; border-radius:5px;">
+      </label>
+      <label>Mensaje:
+        <textarea name="mensaje" rows="5" required style="width:100%; padding:8px; border:1px solid #ccc; border-radius:5px;"></textarea>
+      </label>
+      <button type="submit" style="background:blueviolet; color:white; padding:10px; border:none; border-radius:5px; cursor:pointer;">Enviar</button>
+    </form>
+    <p id="formStatus" style="margin-top:10px;"></p>
+  </div>
+</section>
+<script>
+// Manejar el envío con feedback visual
+document.getElementById("contactForm").addEventListener("submit", async function(e) {
+  e.preventDefault();
+  const form = e.target;
+  const data = new FormData(form);
+  const status = document.getElementById("formStatus");
+
+  try {
+    const res = await fetch(form.action, {
+      method: form.method,
+      body: data,
+      headers: { 'Accept': 'application/json' }
+    });
+    if (res.ok) {
+      status.innerHTML = "✅ ¡Tu mensaje fue enviado con éxito!";
+      form.reset();
+    } else {
+      status.innerHTML = "❌ Hubo un error. Intenta nuevamente.";
+    }
+  } catch (err) {
+    status.innerHTML = "⚠️ Error de conexión. Inténtalo más tarde.";
+  }
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,528 @@
+*{
+box-sizing:border-box;
+}
+html{
+scroll-behavior: smooth;
+}
+body{
+font-family: 'Roboto', sans-serif;
+margin:0;
+}
+h1{ font-size: 3.5em;}
+h2{ font-size: 2.7em;}
+h3{ font-size: 2em;}
+p{ font-size: 1.25em;}
+ul{ list-style: none;}
+li{ font-size: 1.25em;}
+button{
+font-size: 1.25em;
+font-weight: bold;
+padding: 10px 30px;
+border-radius: 5px;
+border: 2px solid rgba(0, 0, 0, 0.3);
+box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+color: white;
+background-color:blueviolet;
+}
+button:hover{
+background-color:rgb(101, 33, 165);
+}
+.container{
+max-width: 1400px;
+margin: auto;
+}
+.color-acento{color: blueviolet;}
+header{
+background-color: rgb(245, 245, 245);
+}
+header .logo{
+margin:0;
+padding: 25px 30px;
+font-weight: bold;
+color:blueviolet;
+font-size: 1.6em;
+}
+header .container{
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+header nav{
+display:flex;
+flex-direction: column;
+text-align: center;
+padding-bottom: 25px;
+}
+header a{
+padding: 5px 12px;
+text-decoration: none;
+font-weight: bold;
+color: black;
+}
+header a:hover{
+color:blueviolet
+}
+#hero {
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+flex-direction: column;
+height: 90vh;
+color: white;
+background-image: linear-gradient(
+0deg,
+rgba(0,0,0,0.5),
+rgba(0,0,0,0.5)
+)
+,url("../imagenes/Programador.jpeg");
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center center;
+}
+#hero h1{
+color: white;
+}
+#hero button{
+font-size: 1.7em;
+}
+#Somos-proya .container{
+text-align: center;
+padding: 200px 12px;
+}
+#Nuestros-programas{
+background-color: rgb(30, 30, 30);
+color: white;
+text-align: center;
+}
+#Nuestros-programas .container{
+padding: 150px 12px;
+}
+#Nuestros-programas h2{
+margin-top: none;
+font-size: 3.2em;
+}
+#Nuestros-programas p{
+display:none
+}
+#Nuestros-programas .carta{
+background-position: center center;
+background-size: cover;
+padding: 50px 0px;
+margin: 30px;
+border-radius: 15px;
+}
+.carta:first-child{
+background-image: linear-gradient(
+0deg,
+rgba(0,0,0,0.5),
+rgba(0,0,0,0.5)
+)
+,url("/imagenes/MACHUPICHU.jpg");
+}
+.carta:nth-child(2){
+background-image: linear-gradient(
+0deg,
+rgba(0,0,0,0.5),
+rgba(0,0,0,0.5)
+)
+,url("../imagenes/FONDO.jpg");
+}
+.carta:nth-child(3){
+background-image: linear-gradient(
+0deg,
+rgba(0,0,0,0.5),
+rgba(0,0,0,0.5)
+)
+,url("/imagenes/paz.jpg");
+}
+#caracteristicas .container{
+text-align: center;
+padding: 250px 12px;
+}
+#caracteristicas li{
+margin: 16px 0px;
+font-weight: bold;
+}
+#aplica-ya {
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+background-color: rgb(30, 30, 30);
+color: white;
+height: 80vh;
+}
+#aplica-ya h2{
+font-size: 9vw;
+}
+#aplica-ya button{
+font-size: 5vw;
+}
+footer{
+background-color: rgb(230, 230, 230);
+}
+footer p{
+margin:0;
+padding: 12px;
+color: rgb(100, 100, 100);
+}
+footer .container{
+height: 150px;
+display: flex;
+justify-content: center;
+align-items: flex-end;
+}
+@media (min-width:720px){
+header{
+position:fixed;
+width:100%;
+}
+header .container{
+flex-direction: row;
+justify-content: space-between;
+}
+header nav{
+flex-direction:row;
+padding-bottom: 0;
+padding-right: 20px;
+}
+#hero h1{
+font-size: 5em;
+}
+#Somos-proya .container{
+display: flex;
+justify-content:space-evenly;
+}
+#Somos-proya .texto{
+width:50%;
+max-width: 600px;
+text-align: initial;
+padding-left: 30px;
+display: flex;
+flex-direction: column;
+justify-content:center;
+}
+#Somos-proya h2{
+margin-top: 0px;
+}
+#Somos-proya .img-container{
+background-image: linear-gradient(
+0deg,
+rgba(0,0,0,0.5),
+rgba(0,0,0,0.5)
+), url("../imagenes/PLAYA.jpg");
+background-size: cover;
+background-position: center center;
+height: 500px;
+width: 400px;
+}
+#Nuestros-programas .programas{
+display: flex;
+justify-content: center ;
+}
+#Nuestros-programas p{
+display: block;
+margin-bottom: 30px;
+}
+#Nuestros-programas h2{
+font-size: 4em;
+}
+#Nuestros-programas h3{
+margin-top: 0;
+}
+#Nuestros-programas .carta{
+padding: 50px;
+background-size: 100% 150%;
+background-repeat: no-repeat;
+background-position-y: 0 ;
+background-color: rgba(50, 50, 50,0.5);
+box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+}
+.carta:first-child{
+background-image: linear-gradient(
+0deg,
+rgba(0,0,0,0.5),
+rgba(0,0,0,0.5)
+)
+,url("../imagenes/JAVA.jpg");
+}
+.carta:nth-child(2){
+background-image: linear-gradient(
+0deg,
+rgba(0,0,0,0.5),
+rgba(0,0,0,0.5)
+)
+,url("../imagenes/WEB.jpg");
+}
+.carta:nth-child(3){
+background-image: linear-gradient(
+0deg,
+rgba(0,0,0,0.5),
+rgba(0,0,0,0.5)
+)
+,url("../imagenes/PHYTON.jpg");
+}
+#caracteristicas{
+background-image: url("../imagenes/mujer.jpg");
+background-repeat: no-repeat;
+background-size: 500px 400px;
+background-position: calc(100vw - 500px) 120px;
+}
+#caracteristicas .container{
+text-align: initial;
+}
+#caracteristicas ul{
+margin-left:100 px
+}
+#aplica-ya h2{
+font-size: 5em;
+}
+#aplica-ya button{
+font-size: 2em;
+}
+footer .container{
+justify-content: flex-end;
+}
+}
+@media (min-width: 1200px){
+#caracteristicas{
+background-position-x:calc(100vw - 800px);
+}
+}
+/* 🗨️ Burbuja del asistente */
+#assistantBubble {
+    position: absolute;
+    left: 95px; /* un poco a la derecha de la chica */
+    bottom: 40px; /* ajusta esta altura si la burbuja se ve muy arriba o abajo */
+    background: white;
+    border: 2px solid blueviolet;
+    border-radius: 15px;
+    padding: 8px 15px;
+    font-size: 14px;
+    color: blueviolet;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+    white-space: nowrap;
+    animation: aparecer 0.8s ease;
+    z-index: 999;
+}
+
+/* Triángulo tipo "globo de diálogo" */
+#assistantBubble::after {
+    content: "";
+    position: absolute;
+    left: -8px;
+    top: 50%;
+    transform: translateY(-50%);
+    border-width: 8px;
+    border-style: solid;
+    border-color: transparent white transparent transparent;
+}
+
+/* Animación de entrada suave */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+#ubicacion {
+  background-color: #000; /* Fondo negro */
+  color: white;
+  text-align: center;
+  padding: 50px 0;
+}
+
+#ubicacion h2 {
+  color: #9b59b6; /* Violeta suave */
+  margin-bottom: 10px;
+}
+
+.mapa {
+  max-width: 800px;
+  margin: 0 auto;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* El contenedor principal */
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+/* Estilo del botón */
+.boton-aplica {
+    font-size: 1.25em;
+    font-weight: bold;
+    padding: 10px 30px;
+    border-radius: 5px;
+    border: 2px solid rgba(0, 0, 0, 0.3);
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+    color: white;
+    background-color: blueviolet;
+    text-decoration: none;
+    display: inline-block;
+    cursor: pointer;
+    text-align: center;
+}
+
+/* Estilo para el héroe */
+#hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 0;
+}
+
+/* Contenedor para el iframe al costado */
+#iframeContainer {
+    display: none;
+    position: fixed; 
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    width: 50%; 
+    height: 80%;
+    border: 2px solid rgba(0,0,0,0.3);
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+    background-color: white;
+    overflow: hidden;
+}
+
+/* Estilo del iframe */
+#iframeContainer iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Botón de cerrar (X) minimalista */
+#closeIframe {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #555;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.2s ease;
+    z-index: 10;
+}
+
+#closeIframe:hover {
+    color: crimson;
+    transform: scale(1.2);
+}
+
+/* 🆕 Estilos del asistente */
+#assistant {
+    position: fixed;
+    bottom: 15px;
+    left: 15px;
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    z-index: 1000;
+}
+
+#assistant img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #555;
+    background: #fff;
+    cursor: pointer;
+}
+
+#assistantBox {
+    display: none;
+    background: #fff;
+    border: 2px solid #888;
+    border-radius: 10px;
+    padding: 10px;
+    width: 240px;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    font-size: 14px;
+}
+
+#assistantBox h4 {
+    margin: 0 0 10px 0;
+    font-size: 16px;
+    color: blueviolet;
+    text-align: center;
+}
+
+#assistantBox button {
+    margin-top: 5px;
+    width: 100%;
+    padding: 8px;
+    border: none;
+    background: blueviolet;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#assistantBox button:hover {
+    background: indigo;
+}
+
+#assistantResponse {
+    margin-top: 10px;
+    padding: 8px;
+    background: #f1f1f1;
+    border-radius: 5px;
+    font-size: 13px;
+    color: #333;
+    min-height: 40px;
+}
+@media (max-width: 768px) {
+  /* Secciones más compactas */
+  #hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #hero h1 {
+    font-size: 1.8rem;
+  }
+
+  #hero h2 {
+    font-size: 1.2rem;
+  }
+
+  .boton-aplica {
+    margin-top: 15px;
+  }
+
+  #assistant img {
+    width: 60px;
+    height: 60px;
+  }
+
+  #iframeContainer {
+    width: 90%;
+    height: 70%;
+    right: 5%;
+  }
+
+  header nav a {
+    display: block;
+    margin: 10px 0;
+  }
+}

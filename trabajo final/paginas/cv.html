@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title> Footer íconos para redes Sociales</title>
+	<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+	body {
+		font-family: Arial, sans-serif;
+		margin: 0;
+		min-height: 100vh;
+		display: flex;
+		flex-direction: column;
+	}
+	main {
+		flex: 1;
+		padding: 20px;
+	}
+
+	footer {
+		background-color: #222;
+		color: white;
+		text-align: center;
+		padding: 5px 0;
+	}
+
+	footer .social-icons {
+		margin-top: 10px;
+	}
+
+	footer .social-icons a {
+		display: inline-flex;
+		justify-content: center;
+		align-items: center;
+		width: 50px;
+		height: 50px;
+		margin: 0 10px;
+		border-radius: 50%;
+		color: white;
+		font-size: 24px;
+		text-decoration: none;
+		transition: transform 0.3s ease, box-shadow 0.3s ease;
+	}
+
+	footer .social-icons a.facebook {
+		background-color: #3b5998;
+	}
+	footer .social-icons a.twiter {
+		background-color: #1da1f2;
+	}
+	footer .social-icons a.linkedin {
+		background-color: #0077b5;
+	}
+	footer.social-icons a:hover {
+		transform: scale(1.2);
+		box-shadow: 0 0 10px rgba(255, 255, 255, 0.7);
+	}
+
+	/* ======== ESTILOS DEL CV QUE SE MUESTRA ABAJO ========== */
+	.cv-container {
+		background: #fff;
+		padding: 40px 30px;
+		width: 100%;
+		box-sizing: border-box;
+		box-shadow: 0 -2px 8px rgba(0,0,0,0.1);
+	}
+
+	.cv-header {
+		text-align: center;
+		margin-bottom: 30px;
+	}
+	.cv-header h1 {
+		font-size: 2.5rem;
+		margin: 0;
+		color: #6a0dad;
+	}
+	.cv-header p {
+		font-size: 1.2rem;
+		color: #555;
+		margin-top: 5px;
+		font-style: italic;
+	}
+
+	.cv-section {
+		margin-bottom: 30px;
+	}
+	.cv-section h2 {
+		color: #6a0dad;
+		border-bottom: 2px solid #6a0dad;
+		padding-bottom: 5px;
+		margin-bottom: 15px;
+	}
+
+	.cv-section ul {
+		padding-left: 20px;
+	}
+
+	.cv-section ul li {
+		margin-bottom: 10px;
+	}
+
+	.skills span {
+		display: inline-block;
+		background: #6a0dad;
+		color: white;
+		padding: 5px 12px;
+		margin: 5px 8px 5px 0;
+		border-radius: 20px;
+		font-weight: 600;
+		font-size: 0.9rem;
+	}
+</style>
+</head>
+
+<body>
+
+<main>
+	Sobre Mi
+	<p><contenido principal aquí></p>
+</main>
+
+<!-- CV en la parte inferior antes del footer -->
+<section class="cv-container">
+	<div class="cv-header">
+		<h1>Dilan Julca</h1>
+		<p>Programador de Videojuegos</p>
+	</div>
+
+	<div class="cv-section">
+		<h2>Perfil Profesional</h2>
+		<p>Apasionado programador de videojuegos con 2 años de experiencia desarrollando juegos para diversas plataformas. Enfocado en crear experiencias inmersivas combinando habilidades técnicas con diseño interactivo.</p>
+	</div>
+
+	<div class="cv-section">
+		<h2>Experiencia</h2>
+		<ul>
+			<li>Desarrollo de juego de invasión alienígena.</li>
+			<li>Creación de juego de lucha.</li>
+			<li>Optimización y mejoras en juegos multiplataforma.</li>
+		</ul>
+	</div>
+
+	<div class="cv-section">
+		<h2>Habilidades</h2>
+		<div class="skills">
+			<span>Java</span>
+			<span>Python</span>
+			<span>Unity</span>
+			<span>C#</span>
+			<span>Diseño de juegos</span>
+		</div>
+	</div>
+
+	<div class="cv-section">
+		<h2>Educación</h2>
+		<p>Licenciatura en Ingeniería de Software, SENATI (2025 - 2028)</p>
+	</div>
+</section>
+
+<!-- Footer -->
+<footer>
+	<p>
+		Sígueme en las redes sociales
+		<div class="social-icons">
+			<a href="https://www.facebook.com/" class="facebook" target="_blank" aria-label="Facebook">
+				<i class="fab fa-facebook"></i>
+			</a>
+			<a href="https://x.com/?lang=es" class="twiter" target="_blank" aria-label="Twitter">
+				<i class="fab fa-twitter"></i>
+			</a>
+			<a href="https://www.linkedin.com/" class="linkedin" target="_blank" aria-label="LinkedIn">
+				<i class="fab fa-linkedin"></i>
+			</a>
+		</div>
+	</p>
+</footer>
+
+</body>
+</html>
